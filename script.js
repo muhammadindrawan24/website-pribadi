@@ -396,7 +396,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initParticles();
   initShootingStars();
   initScrollReveal();
-  initCinema();
+  initHologram();
   initSkillBars();
   initCounters();
   initTyping();
@@ -670,12 +670,12 @@ function initScrollReveal() {
   els.forEach(el => obs.observe(el));
 }
 
-function initCinema() {
-  const cinema = document.querySelector('.about-cinema');
+function initHologram() {
+  const holo = document.querySelector('.about-hologram');
   const section = document.getElementById('about');
-  if (!cinema || !section || !('IntersectionObserver' in window)) return;
+  if (!holo || !section || !('IntersectionObserver' in window)) return;
   const obs = new IntersectionObserver(entries => {
-    cinema.classList.toggle('is-idle', !entries[0].isIntersecting);
+    holo.classList.toggle('is-idle', !entries[0].isIntersecting);
   }, { threshold:0 });
   obs.observe(section);
 }
