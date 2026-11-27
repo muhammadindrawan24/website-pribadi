@@ -396,7 +396,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initParticles();
   initShootingStars();
   initScrollReveal();
-  initCinema();
   initSkillBars();
   initCounters();
   initTyping();
@@ -668,16 +667,6 @@ function initScrollReveal() {
     });
   }, { threshold:0.1, rootMargin:'0px 0px -50px 0px' });
   els.forEach(el => obs.observe(el));
-}
-
-function initCinema() {
-  const cinema = document.querySelector('.about-cinema');
-  const section = document.getElementById('about');
-  if (!cinema || !section || !('IntersectionObserver' in window)) return;
-  const obs = new IntersectionObserver(entries => {
-    cinema.classList.toggle('is-idle', !entries[0].isIntersecting);
-  }, { threshold:0 });
-  obs.observe(section);
 }
 
 /* ══════════════════════════
