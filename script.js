@@ -96,6 +96,8 @@ const T = {
     'pf.view':'Lihat Project',
     'pf.read':'Baca Artikel',
     'pf.prototype':'Lihat Prototype',
+    'pf.download':'Unduh .pbix',
+    'pf.downloadLink':'Unduh Dashboard',
 
     'pf0.title':'Website Dunia Styrofoam Gresik',
     'pf0.desc':'Website statis umkm desa pongangan (duniastyrofoam)',
@@ -111,6 +113,9 @@ const T = {
 
     'pf4.title':'KLINIK SEHAT',
     'pf4.desc':'Aplikasi manajemen klinik dengan 4 role akses: petugas, admin, dokter, dan pasien; dilengkapi manajemen stok obat, keuangan, laporan PDF, dan lainnya.',
+
+    'pf5.title':'Dashboard Visual Data',
+    'pf5.desc':'Dashboard visualisasi data dari tugas UTS menggunakan Power BI, berisi analisis dan insight dalam bentuk grafik interaktif.',
 
     /* CONTACT */
     'ct.eyebrow':'Kontak',
@@ -266,6 +271,8 @@ const T = {
     'pf.view':'View Project',
     'pf.read':'Read Article',
     'pf.prototype':'View Prototype',
+    'pf.download':'Download .pbix',
+    'pf.downloadLink':'Download Dashboard',
 
     'pf0.title':'Website Styrofoam word Gresik',
     'pf0.desc':'project web static umkm desa pongangan (dunia styroform gresik)',
@@ -281,6 +288,9 @@ const T = {
 
     'pf4.title':'KLINIK SEHAT',
     'pf4.desc':'Clinic management application with 4 access roles: staff, admin, doctor, and patient; equipped with medicine stock management, finance, PDF reports, and more.',
+
+    'pf5.title':'Data Visualization Dashboard',
+    'pf5.desc':'Data visualization dashboard from a UTS assignment built with Power BI, presenting analysis and insights through interactive charts.',
 
     /* CONTACT */
     'ct.eyebrow':'Contact',
