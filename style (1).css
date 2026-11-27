@@ -1463,14 +1463,23 @@ a.ct-val:hover { color:var(--p); }
 .about-grid { isolation:isolate; }
 .about-text,
 .stats-wrap { position:relative; z-index:2; min-width:0; }
+.about-text {
+  display:grid;
+  grid-template-columns:clamp(96px,10vw,132px) minmax(0,1fr);
+  column-gap:1.25rem;
+  align-items:start;
+}
+.about-text > p,
+.about-text > .about-chips { grid-column:2; }
 .about-lead,
 .about-text p { text-shadow:0 1px 12px rgba(3,5,12,.65); }
 
 .about-hologram {
   --holo-photo:url('assets/images/foto_adi-removebg-preview.png');
+  grid-column:1; grid-row:1 / span 4;
   position:relative; z-index:2; pointer-events:none;
-  width:clamp(110px,12vw,150px); aspect-ratio:437/572;
-  margin:0 0 1.5rem;
+  width:100%; max-width:132px; aspect-ratio:437/572;
+  margin:0;
   perspective:900px;
   perspective-origin:50% 45%;
   mix-blend-mode:screen;
@@ -1582,13 +1591,16 @@ a.ct-val:hover { color:var(--p); }
 }
 
 @media(max-width:1024px) {
-  .about-hologram { width:130px; margin-bottom:1.25rem; }
+  .about-text { grid-template-columns:112px minmax(0,1fr); column-gap:1rem; }
+  .about-hologram { max-width:112px; }
 }
 @media(max-width:768px) {
-  .about-hologram { width:120px; margin-bottom:1.1rem; }
+  .about-text { grid-template-columns:96px minmax(0,1fr); column-gap:.9rem; }
+  .about-hologram { max-width:96px; }
 }
 @media(max-width:480px) {
-  .about-hologram { width:104px; margin-bottom:.9rem; opacity:.82; }
+  .about-text { grid-template-columns:72px minmax(0,1fr); column-gap:.7rem; }
+  .about-hologram { max-width:72px; opacity:.82; }
   .holo-grid-floor { display:none; }
 }
 @media(prefers-reduced-motion: reduce) {
