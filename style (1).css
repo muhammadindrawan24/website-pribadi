@@ -1467,7 +1467,7 @@ a.ct-val:hover { color:var(--p); }
 .about-text p { text-shadow:0 2px 18px rgba(3,5,12,.92); }
 
 .about-hologram {
-  --holo-photo:url('assets/images/foto-masadi-cutout.png');
+  --holo-photo:url('assets/images/foto_adi-removebg-preview.png');
   position:absolute; z-index:0; pointer-events:none;
   left:-10%; top:-12%; width:min(760px,72%); height:124%;
   perspective:1100px;
