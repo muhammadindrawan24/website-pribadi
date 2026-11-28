@@ -120,7 +120,7 @@ const T = {
     'pf6.title':'Dashboard Coffee Insight',
     'pf6.desc':'Dashboard analisis penjualan kopi dengan filter produk, KPI, dan grafik interaktif. Tersedia versi live dan source kode Python (Streamlit).',
     'pf6.dashboard':'Lihat Dashboard',
-    'pf6.code':'Lihat Kode (.py)',
+    'pf6.code':'Unduh File (.py)',
 
     /* CONTACT */
     'ct.eyebrow':'Kontak',
@@ -300,7 +300,7 @@ const T = {
     'pf6.title':'Coffee Insight Dashboard',
     'pf6.desc':'Coffee sales analytics dashboard with product filters, KPIs, and interactive charts. Includes a live version and the Python (Streamlit) source code.',
     'pf6.dashboard':'View Dashboard',
-    'pf6.code':'View Code (.py)',
+    'pf6.code':'Download File (.py)',
 
     /* CONTACT */
     'ct.eyebrow':'Contact',
