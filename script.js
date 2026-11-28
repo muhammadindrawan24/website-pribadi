@@ -117,6 +117,9 @@ const T = {
     'pf5.title':'Dashboard Visual Data',
     'pf5.desc':'Dashboard visualisasi data dari tugas UTS menggunakan Power BI, berisi analisis dan insight dalam bentuk grafik interaktif.',
 
+    'pf6.title':'Dashboard Coffee Insight',
+    'pf6.desc':'Dashboard analisis penjualan kopi dengan filter produk, KPI, dan grafik interaktif.',
+
     /* CONTACT */
     'ct.eyebrow':'Kontak',
     'ct.title1':'Mari ',
@@ -291,6 +294,9 @@ const T = {
 
     'pf5.title':'Data Visualization Dashboard',
     'pf5.desc':'Data visualization dashboard from a UTS assignment built with Power BI, presenting analysis and insights through interactive charts.',
+
+    'pf6.title':'Coffee Insight Dashboard',
+    'pf6.desc':'Coffee sales analytics dashboard with product filters, KPIs, and interactive charts.',
 
     /* CONTACT */
     'ct.eyebrow':'Contact',
