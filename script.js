@@ -125,6 +125,9 @@ const T = {
     'pf7.title':'Sertifikat HKI - Coffee Sales Dashboard',
     'pf7.desc':'Sertifikat Hak Kekayaan Intelektual untuk Coffee Sales Dashboard beserta manual book aplikasi.',
 
+    'pf8.title':'Delegasi Perguruan Tinggi GEMASTIK 2026',
+    'pf8.desc':'GEMASTIK (Pagelaran Mahasiswa Nasional Bidang Teknologi Informasi dan Komunikasi) kategori Desain Pengalaman Pengguna (UX Design) oleh Kemdiktisaintek.',
+
     /* CONTACT */
     'ct.eyebrow':'Kontak',
     'ct.title1':'Mari ',
@@ -307,6 +310,9 @@ const T = {
 
     'pf7.title':'HKI Certificate - Coffee Sales Dashboard',
     'pf7.desc':'Intellectual Property Rights certificate for Coffee Sales Dashboard along with the application manual book.',
+
+    'pf8.title':'University Delegate of GEMASTIK 2026',
+    'pf8.desc':'GEMASTIK (National Student Event in Information and Communication Technology), UX Design category, by Kemdiktisaintek.',
 
     /* CONTACT */
     'ct.eyebrow':'Contact',
