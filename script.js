@@ -122,6 +122,9 @@ const T = {
     'pf6.dashboard':'Lihat Dashboard',
     'pf6.code':'Unduh File (.py)',
 
+    'pf7.title':'Sertifikat HKI - Coffee Sales Dashboard',
+    'pf7.desc':'Sertifikat Hak Kekayaan Intelektual untuk Coffee Sales Dashboard beserta manual book aplikasi.',
+
     /* CONTACT */
     'ct.eyebrow':'Kontak',
     'ct.title1':'Mari ',
@@ -301,6 +304,9 @@ const T = {
     'pf6.desc':'Coffee sales analytics dashboard with product filters, KPIs, and interactive charts. Includes a live version and the Python (Streamlit) source code.',
     'pf6.dashboard':'View Dashboard',
     'pf6.code':'Download File (.py)',
+
+    'pf7.title':'HKI Certificate - Coffee Sales Dashboard',
+    'pf7.desc':'Intellectual Property Rights certificate for Coffee Sales Dashboard along with the application manual book.',
 
     /* CONTACT */
     'ct.eyebrow':'Contact',
