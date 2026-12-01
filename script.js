@@ -68,6 +68,7 @@ const T = {
     'tl2.title':'Magang Bagian Staff TIK',
     'tl2.place':'Kantor Polres Gresik – Divisi Teknologi Informasi & Komunikasi',
     'tl2.desc':'Terlibat dalam pemeliharaan sistem jaringan, pengelolaan administrasi, dan dukungan teknis operasional di lingkungan institusi.',
+    'tl2.cert':'Lihat Sertifikat',
 
     /* TL3 */
     'tl3.title':'Website Dunia Styrofoam Gresik',
@@ -255,6 +256,7 @@ const T = {
     'tl2.title':'IT Staff Internship',
     'tl2.place':'Gresik Police Office – Information & Communication Technology Division',
     'tl2.desc':'Involved in network maintenance, administrative management, and operational technical support within the institution.',
+    'tl2.cert':'View Certificate',
 
     /* TL3 */
     'tl3.title':'Dunia Styrofoam Gresik Website',
