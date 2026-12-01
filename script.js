@@ -96,6 +96,7 @@ const T = {
     'pf.view':'Lihat Project',
     'pf.read':'Baca Artikel',
     'pf.prototype':'Lihat Prototype',
+    'pf.cert':'Lihat Sertifikat',
     'pf.download':'Unduh .pbix',
     'pf.downloadLink':'Unduh Dashboard',
 
@@ -282,6 +283,7 @@ const T = {
     'pf.view':'View Project',
     'pf.read':'Read Article',
     'pf.prototype':'View Prototype',
+    'pf.cert':'View Certificate',
     'pf.download':'Download .pbix',
     'pf.downloadLink':'Download Dashboard',
 
