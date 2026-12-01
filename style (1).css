@@ -404,6 +404,25 @@ body:has(button:hover) .cursor-ring {
   animation:particleDrift linear infinite;
 }
 
+main { position:relative; isolation:isolate; overflow:hidden; }
+.sky-scene {
+  position:absolute; inset:0; z-index:0; overflow:hidden; pointer-events:none;
+  -webkit-mask-image:linear-gradient(to bottom,
+    #000 0%, #000 88vh, rgba(0,0,0,.38) 100vh,
+    rgba(0,0,0,.38) calc(100% - 220px), transparent 100%);
+  mask-image:linear-gradient(to bottom,
+    #000 0%, #000 88vh, rgba(0,0,0,.38) 100vh,
+    rgba(0,0,0,.38) calc(100% - 220px), transparent 100%);
+}
+main > section.hero,
+main > section.section-block {
+  position:relative; z-index:1; background:transparent;
+}
+[data-theme="light"] main > section.hero,
+[data-theme="light"] main > section.section-block { background:transparent; }
+.section-wave path,
+[data-theme="light"] .section-wave path { fill:transparent; }
+
 .hero-wrap {
   flex:1; max-width:1180px; margin:0 auto; padding:4rem 1.5rem 6rem;
   display:grid; grid-template-columns:1fr 1fr; gap:3rem; align-items:center;
