@@ -133,7 +133,6 @@ const T = {
     'pf9.title':'Adiindwn Coffee — Landing Page (Demo)',
     'pf9.desc':'Contoh landing page sinematik untuk specialty coffee roastery dengan scrollytelling, animasi scroll 60fps, dan desain premium.',
     'pf9.view':'Kunjungi Website',
-    'pf9.source':'Lihat Source Code',
     'pf9.note':'Demo — hanya contoh landing page coffee shop, bukan bisnis nyata.',
 
     /* CONTACT */
@@ -327,7 +326,6 @@ const T = {
     'pf9.title':'Adiindwn Coffee — Landing Page (Demo)',
     'pf9.desc':'A sample cinematic landing page for a specialty coffee roastery featuring scrollytelling, 60fps scroll animations, and premium design.',
     'pf9.view':'Visit Website',
-    'pf9.source':'View Source Code',
     'pf9.note':'Demo — sample coffee shop landing page only, not a real business.',
 
     /* CONTACT */
