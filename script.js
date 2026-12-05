@@ -130,6 +130,11 @@ const T = {
     'pf8.title':'Delegasi Perguruan Tinggi GEMASTIK 2026',
     'pf8.desc':'GEMASTIK (Pagelaran Mahasiswa Nasional Bidang Teknologi Informasi dan Komunikasi) kategori Desain Pengalaman Pengguna (UX Design) oleh Kemdiktisaintek.',
 
+    'pf9.title':'Adiindwn Coffee — Landing Page',
+    'pf9.desc':'Landing page sinematik untuk specialty coffee roastery dengan scrollytelling, animasi scroll 60fps, dan desain premium.',
+    'pf9.view':'Kunjungi Website',
+    'pf9.source':'Lihat Source Code',
+
     /* CONTACT */
     'ct.eyebrow':'Kontak',
     'ct.title1':'Mari ',
@@ -317,6 +322,11 @@ const T = {
 
     'pf8.title':'University Delegate of GEMASTIK 2026',
     'pf8.desc':'GEMASTIK (National Student Event in Information and Communication Technology), UX Design category, by Kemdiktisaintek.',
+
+    'pf9.title':'Adiindwn Coffee — Landing Page',
+    'pf9.desc':'A cinematic landing page for a specialty coffee roastery featuring scrollytelling, 60fps scroll animations, and premium design.',
+    'pf9.view':'Visit Website',
+    'pf9.source':'View Source Code',
 
     /* CONTACT */
     'ct.eyebrow':'Contact',
