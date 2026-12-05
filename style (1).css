@@ -695,6 +695,15 @@ body:has(button:hover) .cursor-ring {
 .pf-bg-5 { background:linear-gradient(135deg,#7f1d1d 0%,#EF4444 50%,#FCA5A5 100%); }
 .pf-bg-6 { background:linear-gradient(135deg,#0c4a6e 0%,#0891B2 50%,#FDE047 100%); }
 .pf-bg-7 { background:url("assets/images/adiindwn-coffee.webp") center/cover no-repeat; }
+.pf-bg-8 { background:url("assets/images/preview-styrofoam.webp") center/cover no-repeat; }
+.pf-bg-9 { background:url("assets/images/preview-jurnalpost.webp") center/cover no-repeat; }
+.pf-bg-10 { background:url("assets/images/preview-mentoring.webp") center/cover no-repeat; }
+.pf-bg-11 { background:url("assets/images/preview-entrematch.webp") center/cover no-repeat; }
+.pf-bg-12 { background:url("assets/images/preview-klinik.webp") center/cover no-repeat; }
+.pf-bg-13 { background:url("assets/images/preview-powerbi.webp") center/cover no-repeat; }
+.pf-bg-14 { background:url("assets/images/preview-coffee-insight.webp") center/cover no-repeat; }
+.pf-bg-15 { background:url("assets/images/preview-cert.webp") center/cover no-repeat; }
+.pf-bg-16 { background:url("assets/images/preview-poster.webp") center/cover no-repeat; }
 
 /* Number watermark */
 .pf-number {
