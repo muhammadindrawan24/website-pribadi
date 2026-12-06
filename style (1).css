@@ -661,8 +661,8 @@ body:has(button:hover) .cursor-ring {
 .tl-card h3 { font-family:var(--ff); font-size:1.1rem; font-weight:700; color:var(--text); margin-bottom:0.25rem; }
 .tl-card h4 { font-size:0.85rem; color:var(--p); font-weight:600; margin-bottom:0.8rem; }
 .tl-card p  { color:var(--text-m); font-size:0.9rem; line-height:1.7; }
-.tl-link { display:inline-block; margin-top:1rem; font-size:0.86rem; font-weight:700; color:var(--p); transition:var(--tf); }
-.tl-link:hover { color:var(--a); }
+.tl-link { display:inline-flex; align-items:center; gap:0.35rem; margin-top:1rem; font-size:0.86rem; font-weight:700; color:var(--p); transition:var(--tf); width:fit-content; }
+.tl-link:hover { color:var(--a); transform:translateX(3px); }
 .tl-tags { display:flex; flex-wrap:wrap; gap:0.4rem; margin-top:1rem; }
 .tl-tags span {
   background:rgba(99,102,241,0.08); border:1px solid rgba(99,102,241,0.15);
